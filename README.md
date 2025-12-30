@@ -1,1 +1,1 @@
-# maid_app.index.html
+index.html
